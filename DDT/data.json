@@ -1,0 +1,23 @@
+{
+    "valid":[{
+        "username": "student",
+        "password" : "Password123"
+    },
+    {
+        "username": "student",
+        "password" : "Password123"
+    },
+    {
+        "username": "student",
+        "password" : "Password123"
+    }],
+    "invalid":[{
+        "key" : "value1"
+    },
+    {
+        "key" : "value2"
+    },
+    {
+        "key" : "value3"
+    }]
+}

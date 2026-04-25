@@ -1,0 +1,32 @@
+{
+  "valid": [
+    {
+      "firstName": "Vatan",
+      "lastName": "Harika",
+      "email": "vatanharika@gmail.com",
+      "gender": "Female",
+      "mobile": "9876543210",
+      "dob": "15 Nov 2002",
+      "subjects": ["Hindi"],
+      "hobbies": ["Sports", "Reading"],
+      "address": "Sangrur",
+      "state": "Haryana",
+      "city": "Karnal"
+    }
+  ],
+  "invalid": [
+    {
+      "firstName": "",
+      "lastName": "",
+      "email": "invalid-email",
+      "gender": "Male",
+      "mobile": "123",
+      "dob": "09 Sep 2001",
+      "subjects": [],
+      "hobbies": [],
+      "address": "",
+      "state": "Haryana",
+      "city": "Panipat"
+    }
+  ]
+}

@@ -39,10 +39,15 @@ import {test} from '@playwright/test'
 //     console.log(grandtotal);
 // })
 
-test("Internet Herokuapp", async({page}) => {
-    await page.goto("https://the-internet.herokuapp.com/add_remove_elements/");
-    await page.locator('//button[text()="Add Element"]').click();
-    await page.locator('//button[text()="Add Element"]').click();
-    await page.locator('(//button[text()="Delete"])').first().click();
-    await page.locator('(//button[text()="Delete"])').first().click();
+// test("Internet Herokuapp", async({page}) => {
+//     await page.goto("https://the-internet.herokuapp.com/add_remove_elements/");
+//     await page.locator('//button[text()="Add Element"]').click();
+//     await page.locator('//button[text()="Add Element"]').click();
+//     await page.locator('(//button[text()="Delete"])').first().click();
+//     await page.locator('(//button[text()="Delete"])').first().click();
+// })
+
+test("", async({page}) => {
+    await page.goto("https://demoapps.qspiders.com/ui/dropdown?sublist=0");
+    await page.locator('//select[@id="select3"]').selectOption({value:"India"});
 })
